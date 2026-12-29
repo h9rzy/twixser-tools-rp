@@ -1,0 +1,11 @@
+{
+  "news": [
+    {
+      "id": "2026-12-29-1",
+      "date": "29.12.2026",
+      "title": "Выход версии 1.0",
+      "description": "Панель поверх игры, биндер с тегами, шпаргалки, профиль персонажа.",
+      "image": "https://raw.githubusercontent.com/YOUR_GITHUB/YOUR_REPO/main/images/news-1.png"
+    }
+  ]
+}
